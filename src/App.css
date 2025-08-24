@@ -1,38 +1,103 @@
-.App {
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f4f4f9;
+}
+
+.calculator {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+  width: 350px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.display {
+  background: #222;
+  color: rgb(248, 248, 248);
+  padding: 25px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 18px;
+  text-align: right;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+button {
+  padding: 15px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background: #ddd;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.clear-btn {
+  background-color: #ed1b04;
+  color: white;
+}
+.clear-btn:hover {
+  background-color: #d53a29;
+}
+
+
+.backspace-btn {
+  background-color: #f39c12; 
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.backspace-btn:hover {
+  background-color: #d35400;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.equal-btn {
+  background-color: #18a754; /* Green */
+  color: white;
+  font-weight: bold;
+}
+
+.equal-btn:hover {
+  background-color: #21c967;
+}
+
+.brack-btn {
+  background-color: #616c66; 
+  color: white;
+  font-weight: bold;
+}
+
+.brack-btn:hover{
+  background-color: #414744;
+}
+
+button:hover {
+  background: #bbb;
+}
+
+h3 {
+  grid-column: 1 / -1; 
+  width: 100%;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  text-align: center; 
+  font-weight: bold;
+}
+
+.str-func{
+  background-color: #6d6f6e; 
+  color: white;
+}
+
+.str-func:hover{
+  background: #313433;
 }
